@@ -25,6 +25,8 @@ jobs:
 
       - name: Setup Emscripten
         uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: 7.0.1
 
       - name: Verify Emscripten
         run: |
