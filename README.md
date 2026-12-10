@@ -32,6 +32,7 @@ Comprehensive documentation is available in the [`docs/`](./docs) directory:
 ## Compiling
 - CMake 3.20 or newer.
 - Moss framework 0.1.0
+- Emscripten 7.0.1
 - JavaScript
 - C++ 17
 
