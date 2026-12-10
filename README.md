@@ -20,10 +20,11 @@ Comprehensive documentation is available in the [`docs/`](./docs) directory:
 * Architecture overview
 * Rendering system design
 * Physics system design
-* Audio pipeline
+* Audio pipeline (Using WebAudio)
 * Input system
 * Networking model
 * Platform backend architecture
+* XR support (WebXR)
 * Performance guidelines
 
 - [API cheatsheet](docs/API_Cheatsheet.md)
