@@ -20,7 +20,7 @@ Comprehensive documentation is available in the [`docs/`](./docs) directory:
 * Architecture overview
 * Rendering system design
 * Physics system design
-* Audio pipeline (Using WebAudio)
+* Audio pipeline (WebAudio)
 * Input system
 * Networking model
 * Platform backend architecture
