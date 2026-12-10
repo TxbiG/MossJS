@@ -50,6 +50,7 @@ jobs:
             -B build-wasm \
             -G "Ninja" \
             -DCMAKE_BUILD_TYPE=Release \
+            -DMOSS_BUILD_WEBASSEMBLY=ON \
             -DMOSS_FRAMEWORK_DIR="${GITHUB_WORKSPACE}/Moss"
 
       - name: Build WebAssembly
