@@ -3,3 +3,57 @@ build-debug/
 node_modules/
 dist/
 *.wasm
+
+# ==========================================
+# Node.js Native Addons (node-gyp / N-API / cmake-js)
+# ==========================================
+*.node
+*.o
+*.obj
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lib
+*.exp
+*.pdb
+*.dSYM/
+.node-gyp/
+prebuilds/
+
+# ==========================================
+# WebAssembly / Emscripten Artifacts
+# ==========================================
+*.wasm.map
+*.wast
+*.wat
+*.worker.js
+*.aw.js
+*.data
+# Note: If Emscripten generates a JS glue file (e.g., mylib.js alongside mylib.wasm),
+# ignore it specifically by name so you don't ignore your actual JS source files:
+# mylib.js
+
+# ==========================================
+# Package Managers, Logs & Caches
+# ==========================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnpm-store/
+.eslintcache
+.tsbuildinfo
+coverage/
+
+# ==========================================
+# IDEs & OS
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
