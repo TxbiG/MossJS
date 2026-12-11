@@ -1,4 +1,4 @@
-build/build
+build/
 build-debug/
 node_modules/
 dist/
